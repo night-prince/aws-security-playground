@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pem
+*.key
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Node / frontend (for future dashboard / control plane)
+node_modules/
+dist/
+.build/
+.next/
+coverage/
+
+# CDK / Terraform
+cdk.out/
+.terraform/
+.terraform.lock.hcl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+.aws/
