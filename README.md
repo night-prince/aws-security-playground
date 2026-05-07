@@ -1,4 +1,4 @@
-# AWS Security Playground (Tier‑0 Lab)
+# AWS Security Playground
 
 > Mini production‑grade AWS environment that acts as the **canonical testbed** for all my later cloud‑security projects: Cloud Security Toolkit, Mini‑SIEM, Distributed Port Scanner, and AI‑Augmented Detection.
 
