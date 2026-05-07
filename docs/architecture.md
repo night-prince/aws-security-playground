@@ -1,5 +1,6 @@
 ## Architecture diagram
 
+```text
 ┌─────────────────────────────────────────────────────────────────────┐
 │                             Internet                               │
 └─────────────────────────────────────────────────────────────────────┘
@@ -161,7 +162,7 @@ CI/CD & Tooling
           - smoke: manual/API-triggered smoke_test.py
       • cd-preview.yml:
           - Deploys preview stack after manual approval
-
+```
 ---
 
 ## File structure
